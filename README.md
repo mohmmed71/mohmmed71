@@ -1,76 +1,63 @@
 <!-- "Hero" Header -->
 <div align="center">
-  <img src="https://github.com/BrunnerLivio/brunnerlivio/blob/master/images/welcome.png?raw=true" style="max-width: 100%;" alt="Welcome to my Github Profile" />
+  <img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/welcome.png" style="max-width: 100%;" alt="Welcome to my Github Profile" />
   <br />
   <br />
-  <img height="50" alt="My Name is Livio and I like Node.js" src="images/personal_note.svg" />
+  <!-- بانر متحرك باسمك وتخصصك -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mohammed+Dawood+%F0%9F%91%8B;Frontend+Web+Developer+%F0%9F%92%BB;Building+Modern+%26+Responsive+Web+Apps" alt="Typing SVG" />
   <br />
   <br />
-
 </div>
 
-<!-- Social -->
+<!-- About & Skills -->
+<div align="center">
+  <p>
+    <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,supabase,netlify" alt="My Tech Stack" />
+  </p>
+</div>
+
+<br />
+
+<!-- Social & Links -->
 <table width="100%" align="center">
-<tr>
-<td align="center">
-<a href="https://brunnerliv.io">
-<strong>Visit my personal website </strong>
-<br />
-<br />
-<br />
-
-<p>
-
-<img alt="Globe" height="80" src="images/globe.gif">
-</a>
-</p>
-
-</td>
-
-
-<td align="center">
-<a href="https://www.youtube.com/watch?v=3YxaaGgTQYM&ab_channel=EvanescenceVEVO">
-<strong>Listen to cool music</strong>
-<br />
-<br />
-
-
-<p>
-<img height="100" alt="Music" src="images/music.gif"> 
-</a>
-</p>
-
-</td>
-</tr>
+  <tr>
+    <td align="center" width="50%">
+      <!-- يمكنك استبدال الرابط برابط موقعك الشخصي أو بورتفوليو Netlify -->
+      <a href="https://github.com/mohmmed71">
+        <strong>Explore my Projects</strong>
+        <br />
+        <br />
+        <img alt="Globe" height="80" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/globe.gif" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=jfKfPfyJRdk">
+        <strong>Coding Vibes & Lo-Fi Music</strong>
+        <br />
+        <br />
+        <img height="100" alt="Music" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/music.gif" />
+      </a>
+    </td>
+  </tr>
 </table>
 
-<div align="center">
-<a href="https://github.com/BrunnerLivio/brunnerlivio/issues/62#issuecomment-new"><img src="images/guestbook.svg"></a> 
-</div>
-
-<!-- Guestbook -->
-| Name | Date | Message |
-|---|---|---|
-| <a href="https://github.com/wilu222"><img width="24" src="https://avatars.githubusercontent.com/u/37253580?s=24&u=45c115864774c9ba63c3fd79b33305a3ba2dfa73&v=4" alt="wilu222" /> wilu222</a> |11/25/2026, 5:39:04 AM||
-| <a href="https://github.com/YaoSiQian"><img width="24" src="https://avatars.githubusercontent.com/u/29835749?s=24&v=4" alt="YaoSiQian" /> YaoSiQian</a> |11/14/2026, 5:37:44 PM|hello uwu~|
-| <a href="https://github.com/Feroan101"><img width="24" src="https://avatars.githubusercontent.com/u/87121637?s=24&u=c2a40c99290f5f9dff0f962fa6dc7854103d9e29&v=4" alt="Feroan101" /> Feroan101</a> |10/28/2026, 1:39:50 PM|Hello everyoneeee|
-| <a href="https://github.com/codeNinja62"><img width="24" src="https://avatars.githubusercontent.com/u/166151464?s=24&u=b4154b60a3e5753e88390c5f4a5a5de53d342c77&v=4" alt="codeNinja62" /> codeNinja62</a> |10/27/2026, 1:16:29 PM|hello|
-| <a href="https://github.com/ErMichele"><img width="24" src="https://avatars.githubusercontent.com/u/183268038?s=24&u=13f2ee1abdad8d9180350072085aa7ad093e39aa&v=4" alt="ErMichele" /> ErMichele</a> |10/25/2026, 9:52:15 PM|Yoooooo|
-<!-- /Guestbook -->
-
-<!-- Footer -->
-
-<div align="center">
-
-<img height="120" alt="Thanks for visiting me" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
 <br />
 
+<!-- GitHub Stats -->
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohmmed71&show_icons=true&theme=tokyonight&hide_border=true" alt="Mohammed's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohmmed71&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
 
-<img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/notepad.gif" alt="Site created with Notepad" height="30" />
-<!-- "margin-right: whatever;" -->
-<span>&nbsp;&nbsp;&nbsp;&nbsp;</span>  
-<img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/ie_logo.gif" alt="Microsoft Internet Explorer" />
-<span>&nbsp;&nbsp;&nbsp;&nbsp;</span>  
-<img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/noframes.gif" alt="Microsoft Internet Explorer" />
+<br />
 
+<!-- Footer -->
+<div align="center">
+  <img height="120" alt="Thanks for visiting me" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
+  <br />
+  <img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/notepad.gif" alt="Site created with Notepad" height="30" />
+  <span>&nbsp;&nbsp;&nbsp;&nbsp;</span>  
+  <img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/ie_logo.gif" alt="Microsoft Internet Explorer" />
+  <span>&nbsp;&nbsp;&nbsp;&nbsp;</span>  
+  <img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/noframes.gif" alt="No Frames" />
 </div>
