@@ -23,7 +23,7 @@
   <tr>
     <td align="center" width="50%">
       <!-- يمكنك استبدال الرابط برابط موقعك الشخصي أو بورتفوليو Netlify -->
-      <a href="https://github.com/mohmmed71">
+   <a href="[https://www.youtube.com/channel/UCHdnyzqB7o8-BFqh1Tvs01g](https://www.youtube.com/channel/UCHdnyzqB7o8-BFqh1Tvs01g))" target="_blank">
         <strong>Explore my Projects</strong>
         <br />
         <br />
